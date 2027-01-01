@@ -1,0 +1,13 @@
+analysis,journals,median,q1,q3,min,max
+Main analysis,246,0.0,-3.0,1.0,-6,7
+Thresholds 10 points lower,252,0.0,-3.0,1.0,-6,7
+Thresholds 10 points higher,242,0.0,-3.0,1.0,-5,7
+"Same journals, main analysis (thresholds higher)",242,0.0,-3.0,1.0,-6,7
+Publisher year of first request,229,0,0.0,1.0,-5,7
+"Publisher year of first request, confirmed years",229,0,0.0,1.0,-5,7
+"Same journals, main analysis (first request)",229,0,-3.0,1.0,-6,7
+Publisher year of requirement,130,0.0,0.0,1.0,-5,1
+"Publisher year of requirement, confirmed years",130,0.0,0.0,1.0,-5,2
+"Publisher year of requirement, BMC 2015",130,1.0,1.0,2.0,-5,2
+"Publisher year of requirement, confirmed years and BMC 2015",130,1.0,1.0,2.0,-5,2
+"Same journals, main analysis (requirement)",130,0.0,-1.0,1.0,-6,1

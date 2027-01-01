@@ -1,0 +1,26 @@
+﻿category,removed,class_changed,request_date_changed,requirement_date_changed
+statement_name,data availability,186,128,98
+statement_name,availability of data,12,11,45
+statement_name,data sharing statement,16,17,8
+statement_name,data accessibility,19,20,10
+statement_name,data and materials availability,1,2,1
+statement_name,materials and data availability,0,0,0
+statement_name,data materials and software availability,0,0,0
+statement_name,data and code availability,3,3,3
+statement_name,code and data availability,0,0,0
+statement_name,data and software availability,0,0,0
+statement_name,data code and materials availability,0,0,0
+obligation,must,36,31,92
+obligation,shall,0,0,0
+obligation,require,2,0,2
+obligation,requires,2,1,2
+obligation,required,55,10,58
+obligation,mandatory,0,0,0
+recommendation,should,47,89,0
+recommendation,recommend,0,0,0
+recommendation,recommends,0,0,0
+recommendation,recommended,0,0,0
+recommendation,encourage,0,0,0
+recommendation,encourages,2,2,0
+recommendation,encouraged,4,9,0
+negation,(all negation rules),0,0,0

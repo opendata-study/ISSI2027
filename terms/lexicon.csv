@@ -1,0 +1,32 @@
+﻿category,term
+statement_name,data availability
+statement_name,availability of data
+statement_name,data sharing statement
+statement_name,data accessibility
+statement_name,data and materials availability
+statement_name,materials and data availability
+statement_name,data materials and software availability
+statement_name,data and code availability
+statement_name,code and data availability
+statement_name,data and software availability
+statement_name,data code and materials availability
+obligation,must
+obligation,shall
+obligation,require
+obligation,requires
+obligation,required
+obligation,mandatory
+recommendation,should
+recommendation,recommend
+recommendation,recommends
+recommendation,recommended
+recommendation,encourage
+recommendation,encourages
+recommendation,encouraged
+negation,not required
+negation,not be required
+negation,not mandatory
+negation,not necessary
+negation,does not require
+negation,do not require
+negation,no longer required

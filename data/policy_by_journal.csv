@@ -1,0 +1,852 @@
+rank,journal,publisher,field,policy_class,request_after,request_by,requirement_after,requirement_by
+1,PLoS One,Other,Medicine,required,2014-02-24,2014-03-02,2014-02-24,2014-03-02
+2,Sci Rep,Springer Nature,Medicine,no_readable_capture,,,,
+3,Nat Commun,Springer Nature,"Biochemistry, Genetics and Molecular Biology",no_readable_capture,,,,
+4,RSC Adv,,,no_term,,,,
+5,Sensors (Basel),MDPI,Engineering,encouraged,2016-10-12,2016-11-26,,
+6,Molecules,MDPI,Chemistry,encouraged,2016-06-12,2016-10-21,,
+7,Front Microbiol,Other,Agricultural and Biological Sciences,no_term,,,,
+8,Int J Mol Sci,MDPI,"Biochemistry, Genetics and Molecular Biology",required,2016-07-21,2016-10-25,2023-01-20,2024-02-24
+9,Oncotarget,,,no_term,,,,
+10,Int J Environ Res Public Health,MDPI,Medicine,encouraged,2016-07-01,2016-10-22,,
+11,Materials (Basel),MDPI,Engineering,encouraged,2016-07-04,2016-10-25,,
+12,Front Psychol,Other,Psychology,no_term,,,,
+13,Medicine (Baltimore),,,no_term,,,,
+14,ACS Omega,,,no_term,,,,
+15,PeerJ,Other,Agricultural and Biological Sciences,undetermined,,,,
+16,Front Immunol,Other,Medicine,no_term,,,,
+17,Biomed Res Int,Other,Medicine,encouraged,2017-08-09,2018-04-13,,
+18,Front Plant Sci,Other,Agricultural and Biological Sciences,no_term,,,,
+19,Nutrients,MDPI,Medicine,encouraged,2016-06-14,2016-12-08,,
+20,BMJ Open,,,required,,2017-01-10,2018-09-19,2019-01-30
+21,Front Physiol,Other,Medicine,no_term,,,,
+22,Polymers (Basel),MDPI,Materials Science,required,2016-08-29,2017-02-12,2023-01-22,2024-04-15
+23,BMC Public Health,Springer Nature,Medicine,required,,2016-06-28,,2016-06-28
+24,Nucleic Acids Res,Oxford University Press,"Biochemistry, Genetics and Molecular Biology",required,2023-12-28,2024-09-23,2023-12-28,2024-09-23
+25,Elife,Other,"Biochemistry, Genetics and Molecular Biology",required,2017-06-06,2017-08-11,,2022-05-31
+26,Oncol Lett,Other,Medicine,required,,2022-01-19,,2022-01-19
+27,Front Pharmacol,Other,Medicine,no_term,,,,
+28,BMC Cancer,Springer Nature,Medicine,required,,2016-04-27,,2016-04-27
+29,Proc Natl Acad Sci U S A,Other,"Biochemistry, Genetics and Molecular Biology",required,,2018-01-27,,2018-01-27
+30,Cell Death Dis,Springer Nature,"Biochemistry, Genetics and Molecular Biology",no_readable_capture,,,,
+31,Med Sci Monit,,,no_term,,,,
+32,Ecol Evol,,,required,,2020-11-28,,2020-11-28
+33,BMC Health Serv Res,Springer Nature,Medicine,required,,2016-04-20,,2016-04-20
+34,Nanomaterials (Basel),MDPI,Materials Science,required,2016-08-16,2016-10-25,2023-05-27,2024-03-04
+35,R Soc Open Sci,,,required,,2015-09-06,,2015-09-06
+36,Chem Sci,Other,Chemistry,encouraged,2021-03-01,2021-04-21,,
+37,BMC Genomics,Springer Nature,"Biochemistry, Genetics and Molecular Biology",required,,2017-02-25,,2017-02-25
+38,Exp Ther Med,Other,Medicine,required,,2022-01-22,,2022-01-22
+39,Entropy (Basel),MDPI,Physics and Astronomy,encouraged,2016-07-01,2017-02-02,,
+40,Sci Adv,,,required,,2015-02-15,,2015-02-15
+41,Mol Med Rep,Other,Medicine,required,,2022-01-21,,2022-01-21
+42,PLoS Negl Trop Dis,Other,Medicine,required,2014-02-14,2014-04-13,2014-02-14,2014-04-13
+43,J Am Heart Assoc,,,no_term,,,,
+44,Front Neurosci,Other,Neuroscience,no_term,,,,
+45,Front Neurol,Other,Medicine,no_term,,,,
+46,Onco Targets Ther,,,no_readable_capture,,,,
+47,Trials,Springer Nature,Medicine,required,,2016-06-07,,2016-06-07
+48,Evid Based Complement Alternat Med,Other,Medicine,required,2017-09-06,2018-01-28,2017-09-06,2018-01-28
+49,Parasit Vectors,Springer Nature,Immunology and Microbiology,required,,2016-07-01,,2016-07-01
+50,BMC Infect Dis,Springer Nature,Medicine,required,,2016-08-08,,2016-08-08
+51,Micromachines (Basel),MDPI,Engineering,required,2016-08-12,2016-11-26,2023-01-17,2024-04-14
+52,Zookeys,Other,Agricultural and Biological Sciences,no_term,,,,
+53,Cancer Med,Wiley,Medicine,required,,2021-08-15,,2021-08-15
+54,Heliyon,Other,Medicine,undetermined,,,,
+55,Front Genet,Other,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+56,Cancer Manag Res,,,no_readable_capture,,,,
+57,PLoS Genet,Other,"Biochemistry, Genetics and Molecular Biology",required,2013-10-15,2014-03-28,2013-10-15,2014-03-28
+58,PLoS Comput Biol,Other,"Biochemistry, Genetics and Molecular Biology",required,2013-12-29,2014-03-12,2013-12-29,2014-03-12
+59,Mitochondrial DNA B Resour,Other,Agricultural and Biological Sciences,required,,2020-05-28,,2020-05-28
+60,Cell Rep,Other,"Biochemistry, Genetics and Molecular Biology",required,2016-05-06,2021-12-07,2016-05-06,2021-12-07
+61,Front Chem,Other,Chemistry,no_term,,,,
+62,BMC Bioinformatics,Springer Nature,"Biochemistry, Genetics and Molecular Biology",required,,2016-04-18,,2016-04-18
+63,Int J Nanomedicine,,,no_readable_capture,,,,
+64,Front Psychiatry,Other,Psychology,no_term,,,,
+65,Cureus,,,no_term,,,,
+66,Oxid Med Cell Longev,Other,Medicine,undetermined,,,,
+67,Viruses,MDPI,Medicine,required,2016-03-14,2016-12-22,2023-06-06,2024-04-19
+68,BMC Pregnancy Childbirth,Springer Nature,Medicine,required,,2016-05-18,,2016-05-18
+69,J Cancer,,,no_term,,,,
+70,J Cell Mol Med,Wiley,Medicine,required,,2021-05-29,,2021-05-29
+71,PLoS Pathog,Other,Medicine,required,2014-01-20,2014-03-22,2014-01-20,2014-03-22
+72,Asian Pac J Cancer Prev,,,no_term,,,,
+73,mBio,,,no_readable_capture,,,,
+74,Front Hum Neurosci,Other,Neuroscience,no_term,,,,
+75,Mar Drugs,MDPI,"Biochemistry, Genetics and Molecular Biology",encouraged,2016-04-13,2017-01-10,,
+76,Genes (Basel),MDPI,"Biochemistry, Genetics and Molecular Biology",required,2016-08-28,2016-10-25,2023-03-06,2024-04-15
+77,Neuroimage Clin,Other,Medicine,no_term,,,,
+78,Malar J,Springer Nature,Medicine,required,,2016-04-15,,2016-04-15
+79,J Clin Med,MDPI,Medicine,encouraged,2016-08-28,2017-04-23,,
+80,J Int Med Res,,,undetermined,,,,
+81,Biosci Rep,Other,Medicine,required,2020-09-28,2020-11-05,2020-09-28,2020-11-05
+82,BMC Musculoskelet Disord,Springer Nature,Medicine,required,,2016-06-04,,2016-06-04
+83,Int J Mol Med,Other,Medicine,required,,2022-01-22,,2022-01-22
+84,Acta Crystallogr E Crystallogr Commun,,,no_term,,,,
+85,Front Endocrinol (Lausanne),Other,Medicine,no_term,,,,
+86,Toxins (Basel),MDPI,Agricultural and Biological Sciences,required,2016-07-21,2016-10-25,2023-03-14,2024-08-08
+87,Front Cell Neurosci,Other,Neuroscience,no_term,,,,
+88,Theranostics,,,undetermined,,,,
+89,J Med Internet Res,Other,Medicine,no_readable_capture,,,,
+90,BMC Psychiatry,Springer Nature,Medicine,required,,2016-06-20,,2016-06-20
+91,BMC Vet Res,Springer Nature,Agricultural and Biological Sciences,required,,2016-05-09,,2016-05-09
+92,EFSA J,,,no_readable_capture,,,,
+93,BMC Plant Biol,Springer Nature,Agricultural and Biological Sciences,required,,2016-08-04,,2016-08-04
+94,Physiol Rep,Other,Medicine,no_readable_capture,,,,
+95,Front Mol Neurosci,Other,Neuroscience,no_term,,,,
+96,Bioinformatics,Oxford University Press,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+97,EBioMedicine,Other,Medicine,no_term,,,,
+98,Int J Chron Obstruct Pulmon Dis,Other,Medicine,no_readable_capture,,,,
+99,Front Aging Neurosci,Other,Medicine,no_term,,,,
+100,G3 (Bethesda),Other,"Biochemistry, Genetics and Molecular Biology",no_readable_capture,,,,
+101,J Inequal Appl,,,required,,2016-04-07,,2016-04-07
+102,Front Cell Infect Microbiol,Other,Medicine,no_term,,,,
+103,Adv Sci (Weinh),Wiley,Engineering,no_readable_capture,,,,
+104,Cancer Sci,,,encouraged,,2019-04-03,,
+105,Br J Cancer,Springer Nature,Medicine,no_readable_capture,,,,
+106,BMC Complement Altern Med,Springer Nature,Medicine,required,,2016-04-10,,2016-04-10
+107,BMC Pediatr,Springer Nature,Medicine,required,,2017-03-06,,2017-03-06
+108,Open Access Maced J Med Sci,,,no_term,,,,
+109,J Neuroinflammation,Springer Nature,Medicine,required,,2016-06-13,,2016-06-13
+110,BMC Geriatr,Springer Nature,Medicine,required,,2019-08-19,,2019-08-19
+111,Biotechnol Biofuels,Springer Nature,Immunology and Microbiology,required,,2017-01-16,,2017-01-16
+112,J Transl Med,Springer Nature,Medicine,required,,2016-06-09,,2016-06-09
+113,BMC Med Educ,Springer Nature,Social Sciences,required,,2016-07-01,,2016-07-01
+114,PLoS Biol,Other,"Biochemistry, Genetics and Molecular Biology",required,2014-02-14,2014-07-03,2014-02-14,2014-07-03
+115,Front Oncol,Other,Medicine,no_term,,,,
+116,Am J Case Rep,,,no_term,,,,
+117,eNeuro,,,no_term,,,,
+118,JMIR Res Protoc,Other,Medicine,no_term,,,,
+119,Drug Des Devel Ther,,,no_term,,,,
+120,Stem Cell Res Ther,Springer Nature,"Biochemistry, Genetics and Molecular Biology",required,,2016-06-13,,2016-06-13
+121,World J Gastroenterol,,,no_term,,,,
+122,F1000Res,Other,Medicine,required,2018-04-03,2018-05-15,2018-04-03,2018-05-15
+123,BMC Nephrol,Springer Nature,Medicine,required,,2019-08-21,,2019-08-21
+124,J Vis Exp,,,no_term,,,,
+125,J Orthop Surg Res,Springer Nature,Medicine,required,,2022-06-17,,2022-06-17
+126,Plast Reconstr Surg Glob Open,,,no_term,,,,
+127,J Phys Ther Sci,,,no_term,,,,
+128,Chin Med J (Engl),,,no_readable_capture,,,,
+129,Neuropsychiatr Dis Treat,,,encouraged,,2021-04-15,,
+130,Orthop J Sports Med,,,no_term,,,,
+131,JMIR Mhealth Uhealth,,,no_term,,,,
+132,Clin Ophthalmol,,,encouraged,,2021-04-15,,
+133,Nature,Springer Nature,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+134,Lipids Health Dis,Springer Nature,Medicine,required,,2017-03-31,,2017-03-31
+135,Food Sci Nutr,Wiley,Agricultural and Biological Sciences,required,,2019-11-07,2019-11-07,2021-08-14
+136,Front Behav Neurosci,Other,Neuroscience,no_term,,,,
+137,MMWR Morb Mortal Wkly Rep,,,no_term,,,,
+138,Pak J Med Sci,,,no_term,,,,
+139,J Pain Res,,,encouraged,,2021-04-15,,
+140,J Exp Clin Cancer Res,Springer Nature,"Biochemistry, Genetics and Molecular Biology",no_readable_capture,,,,
+141,Transl Psychiatry,Springer Nature,Medicine,no_readable_capture,,,,
+142,Brain Behav,Wiley,Medicine,no_readable_capture,,,,
+143,Cancers (Basel),MDPI,Medicine,required,2016-09-11,2017-02-17,2023-01-24,2024-02-04
+144,Saudi J Biol Sci,,,no_term,,,,
+145,Arthritis Res Ther,Springer Nature,Medicine,required,,2019-08-23,,2019-08-23
+146,Invest Ophthalmol Vis Sci,,,no_term,,,,
+147,J Vet Med Sci,,,no_term,,,,
+148,J Ophthalmol,Other,Medicine,undetermined,,,,
+149,Pan Afr Med J,,,no_term,,,,
+150,mSphere,,,no_readable_capture,,,,
+151,Vet World,,,no_readable_capture,,,,
+152,Beilstein J Nanotechnol,Other,Materials Science,required,2022-12-08,2024-04-06,2022-12-08,2024-04-06
+153,J Exp Bot,Oxford University Press,Agricultural and Biological Sciences,undetermined,,,,
+154,BMC Ophthalmol,Springer Nature,Medicine,required,,2021-04-19,,2021-04-19
+155,J Cell Biol,Other,"Biochemistry, Genetics and Molecular Biology",undetermined,,,,
+156,Aging (Albany NY),,,no_term,,,,
+157,Syst Rev,Springer Nature,Medicine,required,,2017-07-11,,2017-07-11
+158,Genome Biol Evol,Oxford University Press,"Biochemistry, Genetics and Molecular Biology",required,2020-04-13,2020-05-01,2020-04-13,2020-05-01
+159,Radiat Oncol,Springer Nature,Medicine,required,,2016-04-21,,2016-04-21
+160,JAMA Netw Open,,,required,,2018-09-19,,2018-09-19
+161,Asian-Australas J Anim Sci,,,no_term,,,,
+162,Front Vet Sci,Other,Agricultural and Biological Sciences,no_term,,,,
+163,Patient Prefer Adherence,,,encouraged,,2021-04-15,,
+164,Redox Biol,Other,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+165,J Korean Med Sci,,,no_readable_capture,,,,
+166,Health Qual Life Outcomes,Springer Nature,Medicine,required,,2016-04-15,,2016-04-15
+167,BMC Microbiol,Springer Nature,Medicine,required,,2017-04-19,,2017-04-19
+168,J Appl Clin Med Phys,,,no_readable_capture,,,,
+169,Stem Cell Reports,Other,"Biochemistry, Genetics and Molecular Biology",required,2016-05-06,2024-06-17,2016-05-06,2024-06-17
+170,BMC Oral Health,Springer Nature,Dentistry,required,,2016-05-15,,2016-05-15
+171,Clin Interv Aging,Other,Medicine,encouraged,,2021-04-15,,
+172,Commun Biol,,,no_readable_capture,,,,
+173,J Vet Intern Med,,,no_term,,,,
+174,Pharmaceutics,MDPI,"Pharmacology, Toxicology and Pharmaceutics",required,2016-09-15,2016-10-27,2023-01-21,2024-02-24
+175,J Family Med Prim Care,,,no_term,,,,
+176,J Immunol Res,Other,Medicine,undetermined,,,,
+177,Stem Cells Int,Other,"Biochemistry, Genetics and Molecular Biology",undetermined,,,,
+178,Animals (Basel),MDPI,Agricultural and Biological Sciences,required,2016-08-05,2017-02-22,2023-06-07,2024-02-21
+179,Respir Res,Springer Nature,Medicine,required,,2016-08-06,,2016-08-06
+180,iScience,,,required,,2022-08-03,,2022-08-03
+181,Oncogene,Springer Nature,"Biochemistry, Genetics and Molecular Biology",no_readable_capture,,,,
+182,Oncol Rep,Other,"Biochemistry, Genetics and Molecular Biology",required,,2022-01-19,,2022-01-19
+183,Mol Biol Cell,,,no_term,,,,
+184,BMC Cardiovasc Disord,Springer Nature,Medicine,required,,2019-11-15,,2019-11-15
+185,Crit Care,Springer Nature,Medicine,required,,2016-04-14,,2016-04-14
+186,Zhonghua Xue Ye Xue Za Zhi,,,no_readable_capture,,,,
+187,Biol Open,Other,"Biochemistry, Genetics and Molecular Biology",encouraged,2016-05-25,2016-11-21,,
+188,Microbiome,,,required,,2016-07-06,,2016-07-06
+189,BMC Evol Biol,Springer Nature,"Biochemistry, Genetics and Molecular Biology",required,,2016-07-04,,2016-07-04
+190,Mediators Inflamm,Other,Medicine,undetermined,,,,
+191,Infect Drug Resist,,,encouraged,,2021-04-15,,
+192,BMC Fam Pract,Springer Nature,Medicine,required,,2019-09-21,,2019-09-21
+193,BMC Womens Health,Springer Nature,Medicine,required,,2016-12-27,,2016-12-27
+194,Beilstein J Org Chem,Other,Chemistry,required,2023-02-01,2023-12-01,2023-02-01,2023-12-01
+195,Mol Ther Nucleic Acids,Other,"Biochemistry, Genetics and Molecular Biology",no_readable_capture,,,,
+196,Genome Biol,,,required,,2016-05-21,,2016-05-21
+197,BMJ Glob Health,,,required,,2018-03-23,2018-06-02,2019-04-02
+198,Haematologica,Other,Medicine,no_term,,,,
+199,J Healthc Eng,Other,Medicine,undetermined,,,,
+200,Thorac Cancer,,,undetermined,,,,
+201,Cancer Cell Int,Springer Nature,"Biochemistry, Genetics and Molecular Biology",required,,2017-07-02,,2017-07-02
+202,J Biol Chem,Other,"Biochemistry, Genetics and Molecular Biology",undetermined,,,,
+203,Am J Trop Med Hyg,,,no_term,,,,
+204,J Diabetes Res,Other,Medicine,undetermined,,,,
+205,Iran J Pharm Res,Other,Medicine,no_term,,,,
+206,AMB Express,Springer Nature,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+207,Front Public Health,Other,Medicine,no_term,,,,
+208,Microb Cell Fact,Springer Nature,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+209,Int J Med Sci,,,no_term,,,,
+210,Ther Clin Risk Manag,Other,Medicine,no_term,,,,
+211,Pilot Feasibility Stud,Springer Nature,Medicine,no_term,,,,
+212,Iran J Public Health,,,no_term,,,,
+213,J Exp Med,Other,Immunology and Microbiology,undetermined,,,,
+214,BMC Med,Springer Nature,Medicine,no_readable_capture,,,,
+215,MethodsX,Other,Environmental Science,no_term,,,,
+216,Virol J,Springer Nature,Medicine,required,,2016-05-27,,2016-05-27
+217,Emerg Microbes Infect,,,no_readable_capture,,,,
+218,Indian Heart J,,,no_term,,,,
+219,BMC Anesthesiol,Springer Nature,Medicine,required,,2016-04-10,,2016-04-10
+220,Orphanet J Rare Dis,Springer Nature,Medicine,no_term,,,,
+221,Reprod Health,Springer Nature,Medicine,no_term,,,,
+222,Neural Regen Res,Other,Medicine,no_term,,,,
+223,Foods,MDPI,Agricultural and Biological Sciences,required,2016-08-16,2017-03-25,2023-03-28,2024-04-05
+224,Front Pediatr,Other,Medicine,no_term,,,,
+225,Open Forum Infect Dis,,,no_term,,,,
+226,BMC Med Res Methodol,Springer Nature,Mathematics,required,,2016-07-08,,2016-07-08
+227,FEBS Open Bio,Wiley,"Biochemistry, Genetics and Molecular Biology",no_readable_capture,,,,
+228,Drug Deliv,Other,Materials Science,no_readable_capture,,,,
+229,Insects,MDPI,Agricultural and Biological Sciences,required,2016-09-09,2016-10-25,2023-06-01,2024-04-19
+230,BMC Pulm Med,Springer Nature,Medicine,required,,2017-04-21,,2017-04-21
+231,Endocr Connect,,,no_readable_capture,,,,
+232,Endosc Int Open,,,no_readable_capture,,,,
+233,PLoS Med,Other,Medicine,required,,2015-05-14,,2015-05-14
+234,Plant Biotechnol J,Wiley,Agricultural and Biological Sciences,required,2023-11-17,2024-10-07,2023-11-17,2024-10-07
+235,Biomed Eng Online,Springer Nature,Medicine,required,,2016-10-30,,2016-10-30
+236,Rev Panam Salud Publica,,,no_readable_capture,,,,
+237,J Glob Oncol,,,no_readable_capture,,,,
+238,Int J Oncol,Other,"Biochemistry, Genetics and Molecular Biology",no_readable_capture,,,,
+239,Int J Equity Health,,,no_term,,,,
+240,World J Surg Oncol,Springer Nature,Medicine,required,,2016-09-01,,2016-09-01
+241,Exp Mol Med,,,no_readable_capture,,,,
+242,Int J Biol Sci,,,no_term,,,,
+243,Transl Vis Sci Technol,,,no_term,,,,
+244,Anesth Essays Res,,,no_term,,,,
+245,Iran J Basic Med Sci,,,no_term,,,,
+246,Dis Markers,Other,Medicine,undetermined,,,,
+247,J Educ Health Promot,,,no_term,,,,
+248,Sports (Basel),MDPI,Medicine,required,2016-09-15,2017-03-27,2023-10-01,2024-04-25
+249,J Nutr Health Aging,,,no_term,,,,
+250,BMC Gastroenterol,Springer Nature,Medicine,required,,2019-08-19,,2019-08-19
+251,Gastroenterol Res Pract,Other,Medicine,undetermined,,,,
+252,Braz J Med Biol Res,,,no_term,,,,
+253,J Clin Exp Dent,Other,Dentistry,no_term,,,,
+254,Arch Med Sci,,,no_readable_capture,,,,
+255,ACS Cent Sci,,,no_term,,,,
+256,BMC Neurol,Springer Nature,Medicine,required,,2016-07-10,,2016-07-10
+257,Prev Med Rep,Other,Medicine,no_term,,,,
+258,Am J Mens Health,,,undetermined,,,,
+259,Transl Oncol,Other,Medicine,no_term,,,,
+260,Clin Epidemiol,Other,Medicine,no_term,,,,
+261,J Exerc Rehabil,,,no_term,,,,
+262,BMJ,,,required,2012-10-22,2013-01-30,2012-10-22,2013-01-30
+263,Genome Res,,,no_term,,,,
+264,Mol Psychiatry,Springer Nature,Neuroscience,no_readable_capture,,,,
+265,Gigascience,,,encouraged,,2016-04-15,,
+266,Contemp Clin Dent,,,no_term,,,,
+267,Eur Phys J C Part Fields,Springer Nature,Physics and Astronomy,required,2020-08-28,2020-10-26,2020-08-28,2020-10-26
+268,Saudi Pharm J,,,no_term,,,,
+269,Int J Endocrinol,Other,Medicine,undetermined,,,,
+270,Afr Health Sci,,,no_term,,,,
+271,Braz J Microbiol,,,no_readable_capture,,,,
+272,Clin Epigenetics,Springer Nature,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+273,Psychiatry Investig,Other,Medicine,required,2021-09-20,2021-10-21,2021-09-20,2021-10-21
+274,Euro Surveill,Other,Medicine,no_term,,,,
+275,Cells,MDPI,"Biochemistry, Genetics and Molecular Biology",required,2016-08-28,2017-04-20,2023-05-11,2024-02-24
+276,Environ Sci Pollut Res Int,Springer Nature,Environmental Science,required,,2020-08-30,,2020-08-30
+277,BMC Syst Biol,Springer Nature,"Biochemistry, Genetics and Molecular Biology",required,,2019-08-23,,2019-08-23
+278,Aging Cell,Wiley,"Biochemistry, Genetics and Molecular Biology",required,,2019-11-11,,2019-11-11
+279,Technol Cancer Res Treat,,,undetermined,,,,
+280,Diabetes Ther,Springer Nature,Medicine,no_term,,,,
+281,Electron Physician,,,no_readable_capture,,,,
+282,Neural Plast,Other,Neuroscience,undetermined,,,,
+283,Clin Case Rep,Wiley,Medicine,encouraged,,2021-04-15,,
+284,Database (Oxford),Oxford University Press,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+285,Antimicrob Resist Infect Control,Springer Nature,Medicine,required,,2016-11-25,,2016-11-25
+286,Dis Model Mech,Other,Medicine,encouraged,2016-07-03,2016-09-02,,
+287,Mol Oncol,Wiley,"Biochemistry, Genetics and Molecular Biology",no_readable_capture,,,,
+288,RNA,,,no_term,,,,
+289,Breast Cancer Res,Springer Nature,"Biochemistry, Genetics and Molecular Biology",no_readable_capture,,,,
+290,West J Emerg Med,,,no_readable_capture,,,,
+291,BMC Med Inform Decis Mak,Springer Nature,Health Professions,required,,2016-10-18,,2016-10-18
+292,Chem Cent J,,,no_readable_capture,,,,
+293,Comput Intell Neurosci,Other,Computer Science,undetermined,,,,
+294,Clinics (Sao Paulo),,,no_term,,,,
+295,BMC Med Genet,Springer Nature,Medicine,required,,2016-07-04,,2016-07-04
+296,Cancer Res Treat,,,encouraged,2018-09-10,2019-07-18,,
+297,Indian J Ophthalmol,,,no_term,,,,
+298,Mol Biol Evol,Oxford University Press,"Biochemistry, Genetics and Molecular Biology",undetermined,,,,
+299,Acta Neuropathol Commun,Springer Nature,Medicine,no_term,,,,
+300,Toxicol Rep,Other,Environmental Science,no_term,,,,
+301,Cardiovasc Diabetol,Springer Nature,Medicine,no_readable_capture,,,,
+302,Yonsei Med J,,,no_term,,,,
+303,mSystems,,,no_readable_capture,,,,
+304,J Food Drug Anal,,,no_readable_capture,,,,
+305,J Anal Methods Chem,Other,Chemistry,encouraged,2016-08-25,2018-05-01,,
+306,Oncoimmunology,Other,Medicine,no_term,,,,
+307,Asian Spine J,,,undetermined,,,,
+308,Clin Infect Dis,,,no_term,,,,
+309,Evol Appl,,,required,,2019-11-20,2019-12-10,2021-05-20
+310,Implement Sci,Springer Nature,Health Professions,required,,2016-05-12,,2016-05-12
+311,Adv Biomed Res,,,required,2021-12-06,2022-01-23,2021-12-06,2022-01-23
+312,Brain Sci,MDPI,Medicine,required,2016-08-28,2016-12-22,2023-03-23,2024-04-16
+313,Med J Islam Repub Iran,,,no_readable_capture,,,,
+314,Clin Kidney J,Oxford University Press,Medicine,required,2020-04-23,2024-05-13,2020-04-23,2024-05-13
+315,J Enzyme Inhib Med Chem,,,no_readable_capture,,,,
+316,MedEdPORTAL,,,no_readable_capture,,,,
+317,Comput Math Methods Med,Other,Medicine,undetermined,,,,
+318,J Virol,Other,Medicine,no_readable_capture,,,,
+319,Clin Appl Thromb Hemost,,,undetermined,,,,
+320,Emerg Infect Dis,,,no_term,,,,
+321,Antimicrob Agents Chemother,,,no_readable_capture,,,,
+322,Mol Genet Genomic Med,Wiley,"Biochemistry, Genetics and Molecular Biology",undetermined,,,,
+323,Light Sci Appl,,,no_term,,,,
+324,Mol Metab,Other,Medicine,no_term,,,,
+325,Int Braz J Urol,,,no_readable_capture,,,,
+326,Arq Bras Cardiol,,,no_term,,,,
+327,BMJ Open Sport Exerc Med,,,required,2018-10-09,2019-09-20,2018-10-09,2019-09-20
+328,Biomolecules,MDPI,"Biochemistry, Genetics and Molecular Biology",required,2016-08-01,2016-12-07,2023-02-08,2024-04-19
+329,Front Med (Lausanne),Other,Medicine,no_term,,,,
+330,BMC Palliat Care,Springer Nature,Medicine,required,,2016-05-22,,2016-05-22
+331,Cell Death Discov,Springer Nature,"Biochemistry, Genetics and Molecular Biology",undetermined,,,,
+332,Rev Saude Publica,,,no_term,,,,
+333,Soc Cogn Affect Neurosci,Oxford University Press,Neuroscience,required,2021-03-03,2024-05-18,2021-03-03,2024-05-18
+334,PhytoKeys,Other,Agricultural and Biological Sciences,no_term,,,,
+335,Wellcome Open Res,,,required,2017-09-04,2019-03-20,2017-09-04,2019-03-20
+336,Open Heart,,,required,,2017-02-05,2018-10-30,2019-05-13
+337,Front Bioeng Biotechnol,Other,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+338,Saudi Med J,,,no_readable_capture,,,,
+339,Korean J Food Sci Anim Resour,,,no_readable_capture,,,,
+340,Acta Orthop,Other,Medicine,no_readable_capture,,,,
+341,An Bras Dermatol,,,no_readable_capture,,,,
+342,J Hum Kinet,,,no_readable_capture,,,,
+343,Proc Biol Sci,Other,Agricultural and Biological Sciences,required,2019-04-10,2019-06-30,2019-04-10,2019-06-30
+344,BMC Med Genomics,Springer Nature,"Biochemistry, Genetics and Molecular Biology",required,,2017-02-02,,2017-02-02
+345,SAGE Open Med,,,undetermined,,,,
+346,J Insect Sci,,,no_term,,,,
+347,Integr Cancer Ther,Other,Medicine,required,,2020-04-24,,2020-04-24
+348,Plant Methods,Springer Nature,Agricultural and Biological Sciences,no_readable_capture,,,,
+349,Alzheimers Res Ther,Springer Nature,Medicine,no_readable_capture,,,,
+350,Membranes (Basel),MDPI,Environmental Science,required,2016-09-10,2017-02-26,2023-03-23,2024-04-15
+351,Hepatol Commun,,,no_readable_capture,,,,
+352,Cell Transplant,Other,Medicine,undetermined,,,,
+353,Ann Clin Transl Neurol,Wiley,Medicine,no_term,,,,
+354,J Appl Oral Sci,Other,Dentistry,required,2020-07-09,2021-05-08,2020-07-09,2021-05-08
+355,Glob Health Action,,,no_term,,,,
+356,J Conserv Dent,,,no_term,,,,
+357,Nutr J,Springer Nature,Medicine,required,,2016-10-10,,2016-10-10
+358,Vet Res,Springer Nature,Immunology and Microbiology,no_readable_capture,,,,
+359,J Behav Addict,,,no_readable_capture,,,,
+360,J Diabetes Investig,,,no_term,,,,
+361,Indian J Endocrinol Metab,,,no_term,,,,
+362,Kidney Int Rep,,,required,,2024-03-14,,2024-03-14
+363,BMC Genet,Springer Nature,"Biochemistry, Genetics and Molecular Biology",required,,2019-08-21,,2019-08-21
+364,Healthcare (Basel),MDPI,Medicine,required,2016-08-17,2017-03-18,2023-03-10,2024-04-17
+365,Leukemia,Springer Nature,Medicine,undetermined,,,,
+366,Antioxidants (Basel),MDPI,Medicine,required,2016-08-19,2017-03-07,2023-05-04,2024-04-19
+367,Intern Med,,,no_term,,,,
+368,BMJ Open Qual,,,required,,2017-07-19,2018-06-04,2019-07-18
+369,J Radiat Res,,,no_term,,,,
+370,Korean J Intern Med,,,no_term,,,,
+371,Mem Inst Oswaldo Cruz,,,no_term,,,,
+372,Environ Health Perspect,,,no_readable_capture,,,,
+373,Obesity (Silver Spring),,,required,2018-11-22,2019-05-27,2018-11-22,2019-05-27
+374,Vaccine,Other,Medicine,no_term,,,,
+375,Int J Behav Nutr Phys Act,Springer Nature,Medicine,required,,2017-07-17,,2017-07-17
+376,Rev Lat Am Enfermagem,,,no_term,,,,
+377,Health Expect,Wiley,Health Professions,required,,2019-06-07,,2019-06-07
+378,Asian J Neurosurg,,,no_term,,,,
+379,JMIR Ment Health,,,no_term,,,,
+380,Global Spine J,,,encouraged,,2020-05-31,,
+381,BMC Biol,Springer Nature,"Biochemistry, Genetics and Molecular Biology",required,,2017-01-13,,2017-01-13
+382,J Neuroeng Rehabil,Springer Nature,Medicine,no_readable_capture,,,,
+383,Korean J Radiol,Other,Medicine,no_readable_capture,,,,
+384,J Int AIDS Soc,Wiley,Medicine,retrieval_failed,,,,
+385,Ann Intensive Care,Springer Nature,Medicine,no_readable_capture,,,,
+386,ISME J,Springer Nature,Environmental Science,undetermined,,,,
+387,EJNMMI Res,Springer Nature,Medicine,no_readable_capture,,,,
+388,J Headache Pain,Springer Nature,Medicine,no_readable_capture,,,,
+389,Pharmacy (Basel),MDPI,Medicine,required,2016-08-07,2016-10-21,2023-01-28,2024-04-18
+390,Neurology,Other,Medicine,no_readable_capture,,,,
+391,Mol Pain,,,no_readable_capture,,,,
+392,Contrast Media Mol Imaging,Other,Medicine,undetermined,,,,
+393,Virulence,Other,Medicine,required,,2022-06-15,,2022-06-15
+394,Hum Vaccin Immunother,,,no_term,,,,
+395,Eur J Case Rep Intern Med,,,no_term,,,,
+396,Mol Ther Methods Clin Dev,Other,"Biochemistry, Genetics and Molecular Biology",no_readable_capture,,,,
+397,J Infect Dis,,,no_term,,,,
+398,Diabetologia,Springer Nature,Medicine,no_term,,,,
+399,Rev Bras Ortop,,,no_readable_capture,,,,
+400,Front Robot AI,,,no_term,,,,
+401,Oncol Res,Other,"Biochemistry, Genetics and Molecular Biology",no_readable_capture,,,,
+402,Neoplasia,,,no_term,,,,
+403,EMBO Mol Med,Other,Medicine,encouraged,,2019-11-20,,
+404,Transplant Direct,,,no_readable_capture,,,,
+405,J Alzheimers Dis,Other,Medicine,no_readable_capture,,,,
+406,BMC Urol,Springer Nature,Medicine,required,,2019-08-21,,2019-08-21
+407,Behav Sci (Basel),MDPI,Psychology,encouraged,2016-07-12,2017-07-31,,
+408,ESC Heart Fail,,,no_term,,,,
+409,Children (Basel),MDPI,Medicine,required,2016-10-09,2017-04-19,2023-06-07,2024-02-13
+410,Endocrinol Diabetes Metab Case Rep,,,no_readable_capture,,,,
+411,Open Med (Wars),Other,Medicine,no_term,,,,
+412,BMC Med Ethics,Springer Nature,Medicine,required,,2019-08-25,,2019-08-25
+413,SSM Popul Health,,,no_readable_capture,,,,
+414,RMD Open,,,required,,2017-02-17,2018-02-26,2018-12-14
+415,Reprod Biol Endocrinol,Springer Nature,Medicine,required,,2016-05-04,,2016-05-04
+416,Contemp Clin Trials Commun,Other,Medicine,no_readable_capture,,,,
+417,Ann Med Surg (Lond),Other,Medicine,no_readable_capture,,,,
+418,J Child Orthop,,,no_readable_capture,,,,
+419,Scand J Trauma Resusc Emerg Med,Springer Nature,Medicine,no_readable_capture,,,,
+420,Ann Rehabil Med,,,no_term,,,,
+421,Biosensors (Basel),MDPI,Engineering,encouraged,2016-09-10,2016-10-25,,
+422,Nat Genet,Springer Nature,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+423,Int J Neuropsychopharmacol,Oxford University Press,Medicine,required,2021-05-10,2024-05-20,2021-05-10,2024-05-20
+424,J Clin Med Res,Other,Medicine,undetermined,,,,
+425,MycoKeys,Other,Agricultural and Biological Sciences,no_term,,,,
+426,Genet Mol Biol,,,no_term,,,,
+427,Ann Transplant,,,no_term,,,,
+428,J Microbiol Biol Educ,,,no_readable_capture,,,,
+429,J Vet Sci,,,no_readable_capture,,,,
+430,Global Health,Springer Nature,Medicine,required,,2019-08-17,,2019-08-17
+431,J Immunother Cancer,Other,Medicine,required,,2016-08-12,,2016-08-12
+432,Indian J Med Res,,,no_term,,,,
+433,Ren Fail,Other,Medicine,encouraged,,2023-12-13,,
+434,Trends Hear,,,required,,2020-05-11,,2020-05-11
+435,Med Oral Patol Oral Cir Bucal,,,no_readable_capture,,,,
+436,Nat Neurosci,Springer Nature,Neuroscience,no_term,,,,
+437,Genetics,Other,"Biochemistry, Genetics and Molecular Biology",required,2017-11-15,2018-01-18,2017-11-15,2018-01-18
+438,Iran Endod J,,,no_term,,,,
+439,J Nanobiotechnology,Springer Nature,Materials Science,required,,2016-08-11,,2016-08-11
+440,J Glob Health,,,no_term,,,,
+441,Brain,Oxford University Press,Medicine,required,2017-08-02,2018-10-06,2017-08-02,2018-10-06
+442,Front Neuroanat,Other,Neuroscience,no_term,,,,
+443,Infect Dis Poverty,Springer Nature,Medicine,required,,2016-04-10,,2016-04-10
+444,J Genet Eng Biotechnol,Springer Nature,"Biochemistry, Genetics and Molecular Biology",required,,2021-03-03,,2021-03-03
+445,Cell Commun Signal,Springer Nature,"Biochemistry, Genetics and Molecular Biology",required,,2016-12-12,,2016-12-12
+446,Health Res Policy Syst,Springer Nature,Medicine,required,,2016-07-29,,2016-07-29
+447,J Gen Physiol,Other,"Biochemistry, Genetics and Molecular Biology",undetermined,,,,
+448,EMBO J,Other,"Biochemistry, Genetics and Molecular Biology",encouraged,,2019-06-19,,
+449,Hum Mol Genet,,,no_term,,,,
+450,Microbiologyopen,Wiley,"Biochemistry, Genetics and Molecular Biology",required,,2021-08-14,,2021-08-14
+451,Oncogenesis,Springer Nature,"Biochemistry, Genetics and Molecular Biology",undetermined,,,,
+452,Front Comput Neurosci,Other,Neuroscience,no_term,,,,
+453,Diabetes Obes Metab,Wiley,Medicine,encouraged,,2019-10-29,,
+454,ERJ Open Res,,,no_term,,,,
+455,Prev Chronic Dis,,,no_term,,,,
+456,Appl Environ Microbiol,Other,"Biochemistry, Genetics and Molecular Biology",no_readable_capture,,,,
+457,Ann Surg Treat Res,,,no_readable_capture,,,,
+458,Eur J Dent,,,no_term,,,,
+459,Kaohsiung J Med Sci,,,no_readable_capture,,,,
+460,Front Cardiovasc Med,Other,Medicine,no_term,,,,
+461,Acta Ortop Bras,,,no_term,,,,
+462,Mol Cells,,,no_readable_capture,,,,
+463,Bioinformation,,,no_readable_capture,,,,
+464,Rev Esp Salud Publica,,,no_term,,,,
+465,Biochem Biophys Rep,Other,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+466,Eur Radiol,,,no_term,,,,
+467,Diabetol Metab Syndr,Springer Nature,Medicine,required,,2019-08-20,,2019-08-20
+468,Microb Biotechnol,,,no_term,,,,
+469,J Am Chem Soc,,,retrieval_failed,,,,
+470,J Cardiothorac Surg,Springer Nature,Medicine,required,,2016-05-13,,2016-05-13
+471,Indian J Anaesth,Other,Medicine,no_term,,,,
+472,Anim Reprod,,,undetermined,,,,
+473,JMIR Public Health Surveill,Other,Medicine,no_term,,,,
+474,Appl Bionics Biomech,Other,Engineering,undetermined,,,,
+475,IUCrJ,,,no_term,,,,
+476,Influenza Other Respir Viruses,Wiley,Medicine,required,,2020-03-27,2020-06-23,2021-01-25
+477,Pain Res Manag,Other,Medicine,undetermined,,,,
+478,Genes Dev,,,no_term,,,,
+479,J Cachexia Sarcopenia Muscle,,,no_readable_capture,,,,
+480,Plants (Basel),MDPI,Agricultural and Biological Sciences,required,2016-08-29,2016-10-19,2023-03-13,2024-04-14
+481,Microorganisms,MDPI,Agricultural and Biological Sciences,required,2016-07-02,2017-02-10,2023-04-05,2024-06-25
+482,Nat Med,Springer Nature,Medicine,no_term,,,,
+483,J Cardiovasc Magn Reson,Springer Nature,Medicine,required,,2016-04-22,,2016-04-22
+484,Ann Glob Health,,,no_term,,,,
+485,BMC Endocr Disord,Springer Nature,Medicine,required,,2019-08-22,,2019-08-22
+486,J Ovarian Res,Springer Nature,Medicine,no_readable_capture,,,,
+487,JNMA J Nepal Med Assoc,,,required,2019-07-06,2019-08-10,2019-07-06,2019-08-10
+488,Adv Med Educ Pract,,,no_readable_capture,,,,
+489,Zhongguo Fei Ai Za Zhi,,,no_term,,,,
+490,J Vet Res,,,no_readable_capture,,,,
+491,BMC Biotechnol,Springer Nature,"Biochemistry, Genetics and Molecular Biology",required,,2016-12-08,,2016-12-08
+492,Neuroimage,Other,Neuroscience,encouraged,,2024-01-25,,
+493,Aging Dis,,,no_readable_capture,,,,
+494,Braz J Otorhinolaryngol,,,no_readable_capture,,,,
+495,Front Nutr,Other,Medicine,no_term,,,,
+496,Anatol J Cardiol,,,no_readable_capture,,,,
+497,Bone Joint Res,Other,Medicine,no_readable_capture,,,,
+498,Environ Health,Springer Nature,Environmental Science,required,,2016-04-14,,2016-04-14
+499,Int J Dent,Other,Dentistry,undetermined,,,,
+500,Medicina (Kaunas),MDPI,Medicine,encouraged,,2018-04-18,,
+501,Int J Prev Med,,,no_term,,,,
+502,ChemistryOpen,Wiley,Chemistry,no_readable_capture,,,,
+503,Transl Anim Sci,,,undetermined,,,,
+504,Int J Exerc Sci,,,no_term,,,,
+505,J Ethnobiol Ethnomed,Springer Nature,Agricultural and Biological Sciences,required,,2016-09-11,,2016-09-11
+506,Alzheimers Dement (Amst),,,no_readable_capture,,,,
+507,J Int Soc Prev Community Dent,Other,Dentistry,encouraged,2016-03-07,2020-08-03,,
+508,Ethiop J Health Sci,,,no_readable_capture,,,,
+509,BMB Rep,,,no_readable_capture,,,,
+510,Can J Gastroenterol Hepatol,Other,Medicine,undetermined,,,,
+511,J Atheroscler Thromb,,,no_readable_capture,,,,
+512,ESMO Open,Other,Medicine,required,2018-06-06,2019-09-19,2018-06-06,2019-09-19
+513,J Synchrotron Radiat,,,no_term,,,,
+514,Afr J Prim Health Care Fam Med,Other,Medicine,encouraged,2019-12-28,2020-04-16,,
+515,BMC Pharmacol Toxicol,Springer Nature,Medicine,required,,2016-04-20,,2016-04-20
+516,Metabolites,MDPI,"Biochemistry, Genetics and Molecular Biology",required,2016-09-01,2016-10-25,2023-02-08,2024-03-07
+517,Stem Cells Transl Med,Wiley,"Biochemistry, Genetics and Molecular Biology",no_readable_capture,,,,
+518,Development,Other,"Biochemistry, Genetics and Molecular Biology",encouraged,2016-06-30,2016-08-01,,
+519,AoB Plants,Oxford University Press,Agricultural and Biological Sciences,required,2021-06-17,2022-11-20,2021-06-17,2022-11-20
+520,J Gynecol Oncol,,,no_readable_capture,,,,
+521,Dev Cogn Neurosci,Other,Neuroscience,no_term,,,,
+522,Asian J Androl,,,no_term,,,,
+523,Pulm Circ,,,no_readable_capture,,,,
+524,Mol Vis,,,no_readable_capture,,,,
+525,Curr Zool,,,undetermined,,,,
+526,Ann Rheum Dis,Other,Medicine,required,2018-09-17,2019-04-17,2018-09-17,2019-04-17
+527,Iperception,,,undetermined,,,,
+528,Rheumatol Int,Springer Nature,Medicine,undetermined,,,,
+529,Nutr Metab (Lond),Springer Nature,Medicine,required,,2017-07-02,,2017-07-02
+530,J Anim Sci Biotechnol,Springer Nature,Agricultural and Biological Sciences,required,,2016-10-24,,2016-10-24
+531,J Epidemiol,Other,Medicine,no_readable_capture,,,,
+532,Mol Neurobiol,Springer Nature,Neuroscience,required,2020-08-30,2020-11-20,2020-08-30,2020-11-20
+533,Ann Vasc Dis,,,no_term,,,,
+534,Front Neuroinform,Other,Neuroscience,no_term,,,,
+535,Arch Plast Surg,,,undetermined,,,,
+536,Bioengineering (Basel),MDPI,Medicine,encouraged,2016-08-28,2017-05-07,,
+537,Front Neural Circuits,Other,Neuroscience,no_term,,,,
+538,MedEdPublish (2016),Other,Social Sciences,no_readable_capture,,,,
+539,Indian J Crit Care Med,,,no_term,,,,
+540,Biomed Opt Express,Other,Engineering,no_readable_capture,,,,
+541,J R Soc Interface,Other,"Biochemistry, Genetics and Molecular Biology",required,2019-05-06,2019-10-23,2019-05-06,2019-10-23
+542,CPT Pharmacometrics Syst Pharmacol,,,no_readable_capture,,,,
+543,Acta Clin Croat,,,no_term,,,,
+544,Int J Health Policy Manag,,,no_term,,,,
+545,Life Sci Alliance,,,encouraged,,2018-03-22,,
+546,Breast Cancer Res Treat,Springer Nature,"Biochemistry, Genetics and Molecular Biology",required,,2020-07-25,,2020-07-25
+547,Iran J Nurs Midwifery Res,,,no_term,,,,
+548,Front Neurorobot,Other,Engineering,no_term,,,,
+549,Acta Orthop Traumatol Turc,,,no_readable_capture,,,,
+550,Adv Ther,Springer Nature,Medicine,no_term,,,,
+551,J Endocr Soc,Other,Medicine,no_readable_capture,,,,
+552,Postepy Dermatol Alergol,,,no_readable_capture,,,,
+553,Chemistry,Wiley,Chemistry,no_readable_capture,,,,
+554,Cardiovasc J Afr,,,no_readable_capture,,,,
+555,EFORT Open Rev,,,no_readable_capture,,,,
+556,BMC Neurosci,Springer Nature,Neuroscience,required,,2016-05-02,,2016-05-02
+557,Int J Clin Pediatr Dent,,,no_term,,,,
+558,Gut Liver,,,no_readable_capture,,,,
+559,EXCLI J,,,no_term,,,,
+560,BJGP Open,Other,Medicine,no_readable_capture,,,,
+561,Learn Mem,,,no_term,,,,
+562,Cell J,,,no_term,,,,
+563,Int J Epidemiol,Oxford University Press,Medicine,required,2020-05-06,2020-08-09,2020-05-06,2020-08-09
+564,Epidemiol Infect,Other,Medicine,required,2017-06-06,2021-11-09,2017-06-06,2021-11-09
+565,J Lab Physicians,,,no_readable_capture,,,,
+566,Microb Genom,,,no_term,,,,
+567,Dose Response,,,undetermined,,,,
+568,Biodivers Data J,,,no_term,,,,
+569,Dermatol Pract Concept,,,no_term,,,,
+570,Mol Clin Oncol,Other,Medicine,required,,2022-01-19,,2022-01-19
+571,Plant Direct,Wiley,Agricultural and Biological Sciences,no_term,,,,
+572,Pharmacogn Mag,,,no_term,,,,
+573,Health Sci Rep,Wiley,Medicine,required,,2019-03-21,,2019-03-21
+574,Hortic Res,Oxford University Press,Agricultural and Biological Sciences,no_term,,,,
+575,Pharm Biol,,,encouraged,,2022-06-18,,
+576,Diabetes Metab Syndr Obes,,,no_term,,,,
+577,Int J Reprod Biomed,Other,Medicine,no_readable_capture,,,,
+578,Genome Med,Springer Nature,"Biochemistry, Genetics and Molecular Biology",required,,2019-08-21,,2019-08-21
+579,J Res Med Sci,,,no_term,,,,
+580,Aten Primaria,,,no_readable_capture,,,,
+581,Open Life Sci,Other,Medicine,no_term,,,,
+582,J Neurol Surg B Skull Base,,,no_readable_capture,,,,
+583,J Reprod Dev,,,no_term,,,,
+584,Mucosal Immunol,,,undetermined,,,,
+585,Epigenetics Chromatin,Springer Nature,"Biochemistry, Genetics and Molecular Biology",required,,2016-12-17,,2016-12-17
+586,Arch Public Health,Springer Nature,Medicine,required,,2019-08-23,,2019-08-23
+587,CBE Life Sci Educ,,,no_term,,,,
+588,Vet Sci,MDPI,Agricultural and Biological Sciences,required,2016-01-02,2017-04-23,2023-05-19,2024-04-20
+589,J Geriatr Cardiol,,,no_readable_capture,,,,
+590,J Hematol Oncol,Springer Nature,Medicine,required,,2016-04-20,,2016-04-20
+591,Acta Biomed,,,no_term,,,,
+592,Cereb Cortex,,,no_term,,,,
+593,Geburtshilfe Frauenheilkd,,,no_readable_capture,,,,
+594,Genet Med,Springer Nature,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+595,Clinicoecon Outcomes Res,,,no_term,,,,
+596,Conserv Physiol,Oxford University Press,Environmental Science,required,2021-03-03,2022-09-06,2021-03-03,2022-09-06
+597,Int J Ment Health Syst,Springer Nature,Medicine,required,,2016-11-06,,2016-11-06
+598,Tob Induc Dis,Other,Medicine,no_readable_capture,,,,
+599,Adv Pharm Bull,,,no_readable_capture,,,,
+600,J Taibah Univ Med Sci,,,no_term,,,,
+601,BMC Surg,Springer Nature,Medicine,required,,2016-04-30,,2016-04-30
+602,Ital J Pediatr,Springer Nature,Medicine,required,,2016-04-14,,2016-04-14
+603,IEEE J Transl Eng Health Med,,,no_readable_capture,,,,
+604,J Clin Microbiol,,,no_readable_capture,,,,
+605,Genet Sel Evol,,,required,,2016-07-31,,2016-07-31
+606,JMIR Med Inform,,,no_term,,,,
+607,Gerontol Geriatr Med,,,undetermined,,,,
+608,Pharmacol Res Perspect,Wiley,Medicine,no_readable_capture,,,,
+609,Int Arch Otorhinolaryngol,,,no_readable_capture,,,,
+610,Pediatr Rheumatol Online J,Springer Nature,Medicine,required,,2016-04-11,,2016-04-11
+611,Epilepsia Open,Wiley,Medicine,no_term,,,,
+612,J Korean Neurosurg Soc,Other,Medicine,encouraged,2022-01-19,2022-03-18,,
+613,Einstein (Sao Paulo),,,no_readable_capture,,,,
+614,Pharmaceuticals (Basel),MDPI,Medicine,required,2016-04-01,2016-10-23,2023-01-28,2024-04-19
+615,Mol Cancer,Springer Nature,"Biochemistry, Genetics and Molecular Biology",required,,2017-01-04,,2017-01-04
+616,AMIA Jt Summits Transl Sci Proc,,,no_term,,,,
+617,World J Surg,,,no_term,,,,
+618,Nat Methods,Springer Nature,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+619,Int J Anal Chem,Other,Chemistry,encouraged,2016-08-11,2019-07-18,,
+620,Int J Cancer,Wiley,Medicine,encouraged,,2021-05-23,,
+621,Korean J Physiol Pharmacol,,,no_readable_capture,,,,
+622,Korean J Ophthalmol,,,no_term,,,,
+623,Inquiry,,,required,,2020-05-01,,2020-05-01
+624,Psychopharmacology (Berl),,,encouraged,2021-01-20,2022-03-02,,
+625,Knee Surg Sports Traumatol Arthrosc,,,no_term,,,,
+626,Nurs Open,Wiley,Medicine,encouraged,,2019-03-24,,
+627,Trauma Surg Acute Care Open,Other,Medicine,required,2019-09-23,2020-04-29,2019-09-23,2020-04-29
+628,ScientificWorldJournal,Other,Medicine,encouraged,2017-09-03,2018-11-16,,
+629,Int J Genomics,Other,"Biochemistry, Genetics and Molecular Biology",undetermined,,,,
+630,Lancet,Other,Medicine,no_term,,,,
+631,Braz J Cardiovasc Surg,,,no_readable_capture,,,,
+632,J Vis,,,no_term,,,,
+633,Mol Autism,,,required,,2016-05-20,,2016-05-20
+634,South Asian J Cancer,,,no_term,,,,
+635,Braz J Psychiatry,,,no_readable_capture,,,,
+636,Eur J Psychotraumatol,Other,Psychology,required,,2022-01-20,,2022-01-20
+637,Int J Womens Health,Other,Medicine,no_term,,,,
+638,Adv Radiat Oncol,,,no_term,,,,
+639,Geriatrics (Basel),MDPI,Medicine,required,2016-08-28,2017-08-25,2023-05-30,2024-04-12
+640,Antibiotics (Basel),MDPI,Medicine,required,2015-09-06,2017-04-24,2023-01-19,2024-04-24
+641,Medicines (Basel),MDPI,Medicine,required,2015-10-19,2016-08-28,2023-06-09,2024-04-18
+642,Microbes Environ,,,no_term,,,,
+643,Surg Endosc,,,no_term,,,,
+644,J Cheminform,Springer Nature,"Pharmacology, Toxicology and Pharmaceutics",required,,2019-08-21,,2019-08-21
+645,J Environ Public Health,Other,Medicine,undetermined,,,,
+646,J Otolaryngol Head Neck Surg,Springer Nature,Medicine,no_readable_capture,,,,
+647,J Clin Biochem Nutr,,,no_term,,,,
+648,Arch Endocrinol Metab,,,no_term,,,,
+649,Pol J Radiol,,,no_readable_capture,,,,
+650,Oncologist,Oxford University Press,Medicine,no_readable_capture,,,,
+651,Obstet Gynecol Sci,,,encouraged,,2020-08-10,,
+652,J Neurosci Rural Pract,,,no_term,,,,
+653,Wideochir Inne Tech Maloinwazyjne,,,no_readable_capture,,,,
+654,Gut,,,required,2018-09-17,2019-04-03,2018-09-17,2019-04-03
+655,J Oral Maxillofac Pathol,,,no_term,,,,
+656,Nat Struct Mol Biol,Springer Nature,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+657,Acta Crystallogr D Struct Biol,,,no_term,,,,
+658,BMC Psychol,Springer Nature,Psychology,required,,2016-06-28,,2016-06-28
+659,J Neurosci,,,no_term,,,,
+660,Nat Microbiol,,,no_term,,,,
+661,Anal Bioanal Chem,,,required,,2020-03-08,,2020-03-08
+662,Int J Obes (Lond),Springer Nature,Medicine,undetermined,,,,
+663,Int J Qual Stud Health Well-being,,,encouraged,,2023-12-14,,
+664,Mol Brain,Springer Nature,Neuroscience,required,,2016-04-11,,2016-04-11
+665,Nanomicro Lett,,,undetermined,,,,
+666,Cell Death Differ,Springer Nature,"Biochemistry, Genetics and Molecular Biology",undetermined,,,,
+667,Open Dent J,,,required,2019-01-05,2019-08-26,2021-08-02,2021-10-22
+668,Indian J Community Med,,,no_term,,,,
+669,Indian J Palliat Care,,,no_term,,,,
+670,New Microbes New Infect,,,no_term,,,,
+671,Trop Med Infect Dis,MDPI,Medicine,required,2016-07-02,2017-02-21,2023-09-28,2024-08-04
+672,Saudi J Anaesth,,,no_term,,,,
+673,Iran J Microbiol,,,no_term,,,,
+674,Matern Child Nutr,Wiley,Nursing,encouraged,,2021-08-15,,
+675,Cell,Other,"Biochemistry, Genetics and Molecular Biology",required,2017-09-06,2020-05-04,2017-09-06,2020-05-04
+676,BMJ Open Diabetes Res Care,,,required,2018-06-04,2019-05-16,2018-06-04,2019-05-16
+677,Int J Parasitol Drugs Drug Resist,,,no_term,,,,
+678,Eur J Nucl Med Mol Imaging,Springer Nature,Medicine,required,,2020-04-17,,2020-04-17
+679,Clin Orthop Surg,,,undetermined,,,,
+680,Alzheimers Dement (N Y),,,no_readable_capture,,,,
+681,Int J Health Sci (Qassim),Other,Unknown,no_term,,,,
+682,J Clin Neurol,Other,Medicine,no_readable_capture,,,,
+683,J Indian Soc Periodontol,,,no_term,,,,
+684,Rev Bras Ginecol Obstet,,,no_term,,,,
+685,Indian J Psychol Med,,,required,2018-08-09,2019-07-14,2018-08-09,2019-07-14
+686,J Anaesthesiol Clin Pharmacol,,,no_term,,,,
+687,J Physiol,Other,Medicine,no_readable_capture,,,,
+688,J Adv Prosthodont,,,no_readable_capture,,,,
+689,J Phys Chem C Nanomater Interfaces,,,no_term,,,,
+690,Plant Pathol J,,,no_term,,,,
+691,ACS Appl Mater Interfaces,,,retrieval_failed,,,,
+692,Mol Neurodegener,Springer Nature,Neuroscience,required,,2016-06-23,,2016-06-23
+693,Cold Spring Harb Mol Case Stud,,,no_term,,,,
+694,Hum Resour Health,Springer Nature,Medicine,required,,2016-06-08,,2016-06-08
+695,Pediatr Res,Springer Nature,Medicine,undetermined,,,,
+696,Egypt Heart J,Springer Nature,Medicine,required,,2021-04-23,,2021-04-23
+697,Rev Esp Quimioter,,,no_readable_capture,,,,
+698,Front Cell Dev Biol,Other,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+699,PLoS Curr,Other,Medicine,no_readable_capture,,,,
+700,Radiol Oncol,,,no_readable_capture,,,,
+701,Res Pharm Sci,,,no_term,,,,
+702,Nutr Res Pract,,,no_readable_capture,,,,
+703,J Multidiscip Healthc,,,no_term,,,,
+704,Clin Transl Gastroenterol,,,no_readable_capture,,,,
+705,Rev Inst Med Trop Sao Paulo,,,no_term,,,,
+706,Acta Pharm Sin B,,,no_term,,,,
+707,J Fungi (Basel),MDPI,Agricultural and Biological Sciences,required,2016-09-13,2017-02-06,2023-04-15,2024-03-07
+708,Mol Ther,Other,"Biochemistry, Genetics and Molecular Biology",required,2022-08-02,2022-12-28,2022-08-02,2022-12-28
+709,BMC Ecol,Springer Nature,Agricultural and Biological Sciences,required,,2017-04-01,,2017-04-01
+710,J Autism Dev Disord,,,no_term,,,,
+711,Lancet Glob Health,,,no_readable_capture,,,,
+712,Saf Health Work,,,no_term,,,,
+713,Can J Infect Dis Med Microbiol,Other,Medicine,undetermined,,,,
+714,Malays J Med Sci,,,no_term,,,,
+715,Iran J Parasitol,,,no_term,,,,
+716,Res Pract Thromb Haemost,,,no_term,,,,
+717,Surg Neurol Int,,,no_readable_capture,,,,
+718,Laryngoscope Investig Otolaryngol,,,no_term,,,,
+719,Behav Neurol,Other,Medicine,undetermined,,,,
+720,BMJ Paediatr Open,,,required,,2017-06-28,2020-07-01,2021-03-02
+721,J Ginseng Res,,,no_term,,,,
+722,Perspect Med Educ,,,required,,2022-10-17,,2022-10-17
+723,Gels,MDPI,Materials Science,required,2016-08-19,2018-01-08,2023-04-07,2024-04-23
+724,Glob Health Sci Pract,,,no_term,,,,
+725,Neurol Neuroimmunol Neuroinflamm,Other,Medicine,no_readable_capture,,,,
+726,Braz J Anesthesiol,,,no_readable_capture,,,,
+727,Indian J Psychiatry,,,no_term,,,,
+728,DNA Res,Oxford University Press,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+729,BMC Emerg Med,Springer Nature,Medicine,required,,2016-09-19,,2016-09-19
+730,Front Integr Neurosci,Other,Neuroscience,no_term,,,,
+731,Breed Sci,,,no_term,,,,
+732,Cancer Commun (Lond),,,no_readable_capture,,,,
+733,J Neurol,Springer Nature,Medicine,undetermined,,,,
+734,Sports Health,,,no_term,,,,
+735,Sao Paulo Med J,,,no_term,,,,
+736,Breathe (Sheff),,,no_term,,,,
+737,Diagn Pathol,Springer Nature,Medicine,required,,2016-06-11,,2016-06-11
+738,J Arrhythm,,,encouraged,2019-11-07,2021-08-16,,
+739,Ann Lab Med,,,no_readable_capture,,,,
+740,Cell Mol Gastroenterol Hepatol,,,no_term,,,,
+741,Blood Cancer J,Springer Nature,Medicine,undetermined,,,,
+742,BMC Nutr,,,required,,2016-10-18,,2016-10-18
+743,BMC Nurs,Springer Nature,Medicine,required,,2016-10-18,,2016-10-18
+744,New Phytol,Wiley,Agricultural and Biological Sciences,no_term,,,,
+745,BMJ Open Respir Res,,,required,2018-06-04,2018-12-07,2018-06-04,2018-12-07
+746,Asian J Pharm Sci,,,no_term,,,,
+747,Epidemiol Health,,,encouraged,2018-11-11,2019-05-29,,
+748,Environ Health Prev Med,,,required,,2020-10-22,,2020-10-22
+749,Harm Reduct J,Springer Nature,Medicine,required,,2016-04-30,,2016-04-30
+750,Rice (N Y),Springer Nature,Agricultural and Biological Sciences,required,,2021-12-01,,2021-12-01
+751,Can J Kidney Health Dis,Other,Medicine,no_readable_capture,,,,
+752,Cell Discov,Springer Nature,"Biochemistry, Genetics and Molecular Biology",undetermined,,,,
+753,Pediatr Qual Saf,,,no_readable_capture,,,,
+754,J Contemp Brachytherapy,,,no_readable_capture,,,,
+755,Gastroenterol Hepatol Bed Bench,,,no_term,,,,
+756,Urol Ann,,,no_term,,,,
+757,Nat Chem Biol,Springer Nature,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+758,Brain Struct Funct,Springer Nature,Neuroscience,required,,2021-01-20,,2021-01-20
+759,J Cell Sci,Other,"Biochemistry, Genetics and Molecular Biology",encouraged,2016-06-28,2016-07-31,,
+760,Bone Rep,Other,Medicine,no_readable_capture,,,,
+761,Magn Reson Med,,,no_readable_capture,,,,
+762,Diabetes Spectr,,,no_term,,,,
+763,Nutr Diabetes,Springer Nature,Medicine,undetermined,,,,
+764,Eur J Med Res,Springer Nature,Medicine,no_readable_capture,,,,
+765,Obes Sci Pract,,,encouraged,,2019-11-11,,
+766,Arch Toxicol,Springer Nature,"Pharmacology, Toxicology and Pharmaceutics",required,,2019-11-20,,2019-11-20
+767,Support Care Cancer,Springer Nature,Medicine,undetermined,,,,
+768,Dent Res J (Isfahan),,,no_term,,,,
+769,Dental Press J Orthod,,,no_term,,,,
+770,Investig Clin Urol,,,no_url,,,,
+771,Ind Health,,,no_readable_capture,,,,
+772,Ann Occup Environ Med,Springer Nature,Medicine,required,,2016-11-15,,2016-11-15
+773,Biotechnol Rep (Amst),Other,"Biochemistry, Genetics and Molecular Biology",no_readable_capture,,,,
+774,Arq Bras Cir Dig,,,no_term,,,,
+775,Eur Heart J,Oxford University Press,Medicine,required,2019-12-08,2020-02-25,2019-12-08,2020-02-25
+776,Int J Nurs Sci,Other,Medicine,no_term,,,,
+777,Clin Transl Sci,,,no_readable_capture,,,,
+778,JNCI Cancer Spectr,Oxford University Press,Medicine,no_term,,,,
+779,BJPsych Open,Other,Psychology,no_readable_capture,,,,
+780,Acta Vet Scand,Springer Nature,Veterinary,required,,2017-04-01,,2017-04-01
+781,Neurol Genet,Other,Medicine,no_readable_capture,,,,
+782,Dev Period Med,,,no_readable_capture,,,,
+783,Eur J Transl Myol,,,no_term,,,,
+784,Infect Immun,,,no_readable_capture,,,,
+785,Plant Genome,,,no_readable_capture,,,,
+786,Nat Biotechnol,Springer Nature,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+787,Food Nutr Res,,,no_term,,,,
+788,Clin Pharmacol Ther,,,no_readable_capture,,,,
+789,Ann Saudi Med,,,no_readable_capture,,,,
+790,J Foot Ankle Res,Springer Nature,Medicine,required,,2017-03-29,,2017-03-29
+791,J Tradit Complement Med,,,no_term,,,,
+792,Parasite,,,no_term,,,,
+793,Can Respir J,Other,Medicine,undetermined,,,,
+794,Int J Cardiol Heart Vasc,,,no_term,,,,
+795,Biomol Ther (Seoul),,,no_readable_capture,,,,
+796,Exp Anim,,,no_term,,,,
+797,Ann Dermatol,Other,Medicine,no_readable_capture,,,,
+798,Acta Naturae,,,no_term,,,,
+799,Environ Monit Assess,Springer Nature,Environmental Science,required,2020-09-22,2022-09-04,2020-09-22,2022-09-04
+800,Clin Diabetes,,,no_readable_capture,,,,
+801,Dement Neuropsychol,,,no_term,,,,
+802,Psychol Res Behav Manag,,,no_term,,,,
+803,Qual Life Res,Springer Nature,Medicine,undetermined,,,,
+804,Nagoya J Med Sci,,,no_readable_capture,,,,
+805,Mol Syst Biol,Other,"Biochemistry, Genetics and Molecular Biology",encouraged,,2019-07-19,,
+806,Toxics,MDPI,Environmental Science,required,2016-08-28,2017-05-12,2023-10-01,2024-02-24
+807,Int J Integr Care,,,no_term,,,,
+808,J Biomed Sci,Springer Nature,Medicine,required,,2016-04-23,,2016-04-23
+809,J Bras Pneumol,,,no_readable_capture,,,,
+810,Ann Gastroenterol,,,no_term,,,,
+811,Radiol Bras,,,no_term,,,,
+812,Technol Health Care,,,encouraged,2022-01-21,2022-04-01,,
+813,Eur J Clin Microbiol Infect Dis,Springer Nature,Medicine,required,,2020-08-29,,2020-08-29
+814,Health Equity,,,no_readable_capture,,,,
+815,Int J Hypertens,Other,Medicine,undetermined,,,,
+816,J Biomed Opt,Other,Medicine,required,2020-06-02,2020-07-30,2022-07-15,2024-02-24
+817,Biol Res,Springer Nature,"Biochemistry, Genetics and Molecular Biology",required,,2016-06-13,,2016-06-13
+818,Int J Fertil Steril,,,no_term,,,,
+819,Int J Parasitol Parasites Wildl,,,no_readable_capture,,,,
+820,Ann Oncol,,,no_term,,,,
+821,Mol Med,,,required,,2019-07-19,,2019-07-19
+822,Korean J Parasitol,,,no_term,,,,
+823,J Intensive Care,Springer Nature,Medicine,required,,2019-08-21,,2019-08-21
+824,Pharm Pract (Granada),,,no_term,,,,
+825,Scand J Prim Health Care,,,no_term,,,,
+826,J Antimicrob Chemother,,,undetermined,,,,
+827,BMC Med Imaging,Springer Nature,Medicine,required,,2016-04-22,,2016-04-22
+828,Int J STEM Educ,,,no_readable_capture,,,,
+829,GMS J Med Educ,,,no_readable_capture,,,,
+830,Eur J Nutr,Springer Nature,Medicine,undetermined,,,,
+831,Anesth Pain Med,Other,Medicine,no_readable_capture,,,,
+832,J Dent Sci,,,no_term,,,,
+833,Cent European J Urol,,,no_readable_capture,,,,
+834,J Funct Biomater,MDPI,Engineering,required,2016-09-10,2016-10-25,2023-01-28,2024-03-28
+835,Front Surg,Other,Medicine,no_term,,,,
+836,J Neurogastroenterol Motil,,,no_readable_capture,,,,
+837,Braz J Infect Dis,,,no_readable_capture,,,,
+838,Pathogens,MDPI,Medicine,required,2016-10-05,2017-04-27,2023-05-11,2024-02-24
+839,Front Mol Biosci,Other,"Biochemistry, Genetics and Molecular Biology",no_term,,,,
+840,ACS Nano,,,no_term,,,,
+841,Prev Nutr Food Sci,,,no_readable_capture,,,,
+842,Gates Open Res,,,required,,2020-03-06,,2020-03-06
+843,J Patient Exp,,,encouraged,,2020-05-09,,
+844,Curr Dev Nutr,Oxford University Press,Medicine,required,2019-11-16,2020-05-05,2019-11-16,2020-05-05
+845,Magn Reson Med Sci,,,no_term,,,,
+846,J Int Soc Sports Nutr,Springer Nature,Medicine,required,,2017-11-20,,2017-11-20
+847,Korean J Pediatr,,,no_term,,,,
+848,Clin Cosmet Investig Dermatol,,,no_term,,,,
+849,Rev Paul Pediatr,,,no_term,,,,
+850,Appl Microbiol Biotechnol,Springer Nature,"Biochemistry, Genetics and Molecular Biology",undetermined,,,,
+851,Allergy Asthma Clin Immunol,Springer Nature,Medicine,required,,2016-11-13,,2016-11-13
